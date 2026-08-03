@@ -1,21 +1,34 @@
 package com.example.davidrodriguez_pruebapractica;
 
-public class Birds {
+import java.io.Serializable;
+
+public class Birds implements Serializable {
+    private int imagen;
     private String nombre;
     private String color;
     private String poder;
     private String descripcion;
 
-    public Birds(String nombre, String color) {
+    public Birds(int imagen, String nombre, String color) {
+        this.imagen = imagen;
         this.nombre = nombre;
         this.color = color;
     }
 
-    public Birds(String nombre, String color, String poder, String descripcion) {
+    public Birds(int imagen, String nombre, String color, String poder, String descripcion) {
+        this.imagen = imagen;
         this.nombre = nombre;
         this.color = color;
         this.poder = poder;
         this.descripcion = descripcion;
+    }
+
+    public int getImagen() {
+        return imagen;
+    }
+
+    public void setImagen(int imagen) {
+        this.imagen = imagen;
     }
 
     public String getNombre() {

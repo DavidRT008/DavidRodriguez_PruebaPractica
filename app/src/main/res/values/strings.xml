@@ -3,4 +3,14 @@
     <string name="personajes">Personajes Angry Birds</string>
     <string name="red">Red</string>
     <string name="rojo">Rojo</string>
+    <string name="botonL">ListView</string>
+    <string name="botonR">RecyclerView</string>
+    <string name="name">Nombre</string>
+    <string name="name2">Red</string>
+    <string name="color">Color</string>
+    <string name="color2">Rojo</string>
+    <string name="power">Poder</string>
+    <string name="power2">Impulsarse</string>
+    <string name="description">Descripción</string>
+    <string name="description2">El cardenal rojo es un cardenal del desierto o cardenal norteño redondo y sin extremidades , con plumas rojas que cubren la mayor parte de su cuerpo, de ahí su nombre. Tiene cejas negras y pobladas, un mechón de dos plumas rojas en la cabeza y su cola consta de tres plumas negras cortas con puntas cuadradas. Las plumas de su vientre son de color melocotón y tiene tres pequeñas manchas carmesí dispuestas en una línea horizontal a lo largo de su rostro.</string>
 </resources>
